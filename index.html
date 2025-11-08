@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shashikant Suryawanshi — Portfolio</title>
+  <style>
+    :root{--accent:#0b6cff;--bg:#ffffff;--muted:#6b7280;--card:#f8fafc;--text:#0f172a}
+    *{box-sizing:border-box}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:var(--text); background:var(--bg); line-height:1.5}
+    .container{max-width:960px;margin:32px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:92px;height:92px;border-radius:12px;flex:0 0 92px;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:28px}
+    .subtitle{color:var(--muted);margin-top:6px}
+    .contact{margin-left:auto;text-align:right}
+    .contact a{display:block;color:var(--accent);text-decoration:none}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:24px}
+    main{background:transparent}
+    aside{background:var(--card);padding:18px;border-radius:10px}
+    section.card{background:var(--card);padding:18px;border-radius:10px;margin-bottom:16px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:#fff;padding:8px 10px;border-radius:8px;border:1px solid #e6edf6;color:var(--text);font-weight:600;font-size:13px}
+
+    .exp-item{margin-bottom:12px}
+    .exp-item h4{margin:0 0 4px 0}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+
+    .projects{display:flex;flex-direction:column;gap:10px}
+    .proj{padding:12px;border-radius:8px;background:#fff;border:1px solid #e9f2ff}
+    .proj h5{margin:0}
+    .proj p{margin:6px 0 0;color:var(--muted)}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+    .mutebtn{background:transparent;color:var(--accent);border:1px solid #cce0ff;padding:8px 12px;border-radius:8px}
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr;}
+      .contact{text-align:left;margin-top:8px}
+    }
+
+    /* Print styles for a clean PDF output */
+    @media print{
+      :root{--bg:#fff}
+      body{margin:0}
+      .container{padding:12px;max-width:900px}
+      header{page-break-inside:avoid}
+      aside{display:block}
+      .btn,.mutebtn{display:none}
+      .grid{grid-template-columns:1fr 320px}
+    }
+
+    /* small helpers */
+    .row{display:flex;gap:8px;align-items:center}
+    .badge{font-size:12px;padding:6px 8px;border-radius:999px;background:#eef6ff;color:var(--accent);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">SS</div>
+      <div>
+        <h1>Shashikant Sanjay Suryawanshi</h1>
+        <div class="subtitle">Full Stack .NET Developer • C# • ASP.NET • MVC • SQL Server • Angular</div>
+      </div>
+      <div class="contact">
+        <div><a href="mailto:shashikants2155@gmail.com">shashikants2155@gmail.com</a></div>
+        <div style="color:var(--muted);margin-top:6px">📞 7420942062</div>
+        <div style="margin-top:10px"><a class="btn" href="#contact" onclick="window.print();return false;">Save as PDF / Print</a></div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2 style="margin-top:0">About Me</h2>
+          <p>I am a passionate and skilled Full Stack .NET Developer with hands-on experience building scalable web and desktop applications. I enjoy solving complex problems with clean, maintainable code and staying current with modern .NET technologies.</p>
+        </section>
+
+        <section class="card">
+          <h2 style="margin-top:0">Experience</h2>
+
+          <div class="exp-item">
+            <h4>Jr. Software Developer — Futuretech Software Solutions</h4>
+            <div class="meta">Feb 2024 – Present • Pal RTO, Surat, Gujarat</div>
+            <ul style="margin:6px 0 0 18px;color:var(--muted)">
+              <li>Developed and maintained full-stack applications using C#, .NET Framework (MVC), and SQL Server.</li>
+              <li>Implemented Web APIs and followed 3-tier architecture for maintainability.</li>
+              <li>Performed debugging, optimization, and collaborated on timely deliverables.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item">
+            <h4>Software Trainee — Lemon Technology Pvt. Ltd.</h4>
+            <div class="meta">Jul 2023 – Jan 2024 • Surat, Gujarat</div>
+            <ul style="margin:6px 0 0 18px;color:var(--muted)">
+              <li>Worked on front-end and back-end modules and learned clean coding practices.</li>
+              <li>Hands-on experience in ASP.NET, SQL Server, and OOP concepts.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 style="margin-top:0">Projects</h2>
+          <div class="projects">
+            <div class="proj">
+              <h5>Diamond ERP System</h5>
+              <p>ERP system for diamond businesses handling stone purchase, processing, inventory, price estimation, and profit/loss. Built with C#, ASP.NET MVC and SQL Server. Features role-based access, real-time stock updates and reporting.</p>
+            </div>
+
+            <div class="proj">
+              <h5>Inventory Management System</h5>
+              <p>Web-based inventory solution for product/vendor management, stock tracking, and automated low-stock alerts. Implemented using ASP.NET MVC and SQL Server.</p>
+            </div>
+
+            <div class="proj">
+              <h5>Web API Integration</h5>
+              <p>RESTful APIs using ASP.NET Core Web API with JWT authentication and Angular front-end integration for secure CRUD operations.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 style="margin-top:0">Education</h2>
+          <div style="color:var(--muted)">
+            <strong>MCA</strong> — KBC North Maharashtra University • 77.86%<br>
+            <strong>B.Sc. (Computer Science)</strong> — KBC North Maharashtra University • 77.16%
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <section style="margin-bottom:12px">
+          <h3 style="margin-top:0">Skills</h3>
+          <div class="skills">
+            <div class="skill">C#</div>
+            <div class="skill">ASP.NET MVC</div>
+            <div class="skill">ASP.NET Core Web API</div>
+            <div class="skill">ADO.NET</div>
+            <div class="skill">SQL Server</div>
+            <div class="skill">HTML &amp; CSS</div>
+            <div class="skill">Angular</div>
+            <div class="skill">Visual Studio 2022</div>
+          </div>
+        </section>
+
+        <section style="margin-bottom:12px">
+          <h3 style="margin-top:0">Certifications</h3>
+          <ul style="padding-left:18px;color:var(--muted)">
+            <li>Microsoft .NET Technologies (Rn Reddy IT School)</li>
+            <li>Microsoft SQL Server Certification</li>
+          </ul>
+        </section>
+
+        <section style="margin-bottom:12px">
+          <h3 style="margin-top:0">Personal</h3>
+          <div style="color:var(--muted)">
+            <div><strong>DOB:</strong> 29 Jan 2000</div>
+            <div><strong>Languages:</strong> Marathi, Hindi, English</div>
+            <div style="margin-top:8px"><a href="mailto:shashikants2155@gmail.com" class="mutebtn">Email Me</a></div>
+          </div>
+        </section>
+
+        <section>
+          <h3 style="margin-top:0">Quick Links</h3>
+          <div style="color:var(--muted);font-size:14px">
+            Add GitHub / LinkedIn links here (I can add them if you share URLs)
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      © Shashikant Suryawanshi • Full Stack .NET Developer • Surat, Gujarat
+    </footer>
+  </div>
+</body>
+</html>
